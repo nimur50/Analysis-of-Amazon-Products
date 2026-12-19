@@ -32,7 +32,3 @@ Power BI, DAX, data cleaning, data modeling, data visualization
 ## 🖼️ Dashboard Preview
 ![Dashboard](dashboard.png)
 
-## 💡 Key Insights
-- _Add your best-selling category_
-- _Add your peak sales month_
-- _Add your top product_
